@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "status": "pending-acceptance",
+  "channel": "founder-beta",
+  "platform": "windows-x86_64",
+  "version": "0.1.80",
+  "fileName": "ShowTails.Pro_0.1.80_x64-setup.exe",
+  "url": "https://github.com/ShowTails/downloads/releases/download/v0.1.80/ShowTails.Pro_0.1.80_x64-setup.exe",
+  "sizeBytes": 17334720,
+  "sha256": "c47ffa6cff0d5570f284ae49a60d5cbbae5dfb1f07daff0f34be0e68a4f6be17",
+  "releaseUrl": "https://github.com/ShowTails/downloads/releases/tag/v0.1.80",
+  "thirdPartyLicensesUrl": "https://github.com/ShowTails/downloads/releases/download/v0.1.80/THIRD-PARTY-NOTICES.txt",
+  "correspondingSource": {
+    "version": "0.1.80",
+    "fileName": "ShowTails-OCR-Corresponding-Source-0.1.80.zip",
+    "url": "https://github.com/ShowTails/downloads/releases/download/v0.1.80/ShowTails-OCR-Corresponding-Source-0.1.80.zip",
+    "sizeBytes": 327918570,
+    "sha256": "ee3e74e31da8ed8a73e82c8f41e2bb5667d75f73bc5ad5466342f78c687731c5"
+  }
+}
