@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "enabled": false,
-  "status": "pending-acceptance",
+  "enabled": true,
+  "status": "approved",
   "channel": "founder-beta",
   "platform": "windows-x86_64",
   "version": "0.1.80",
